@@ -1,0 +1,38 @@
+/*
+ * Archivo: fonts.css
+ * Descripción: Este archivo contiene las reglas para importar y utilizar fuentes personalizadas en el proyecto.
+ * Autor: José Arizapana
+ * Fecha de creación: 29-03-2026
+ */
+
+@font-face {
+    font-family: "Roboto";
+    src: url(".FUENTES/Roboto/static/Roboto-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("./FUENTES/Roboto/static/Roboto-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("./FUENTES/Lato/Lato-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("./FUENTES/Lato/Lato-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

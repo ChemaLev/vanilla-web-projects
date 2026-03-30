@@ -1,0 +1,29 @@
+/* Reseteo de Estilos */
+* {
+    text-decoration: none;
+    list-style: none;
+}
+
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Grises Neutros (Escala de Claridad) */
+    --clr-neutral-100: #ffffff; /* Blanco Puro */
+    --clr-neutral-200: #f1f5f9; /* Fondo muy claro / Gris humo */
+    --clr-neutral-300: #e2e8f0; /* Bordes suaves */
+    --clr-neutral-400: #94a3b8; /* Texto de ayuda / Deshabilitado */
+    --clr-neutral-500: #64748b; /* Gris medio */
+
+    /* Negros y Grises Profundos */
+    --clr-neutral-600: #475569; /* Texto secundario */
+    --clr-neutral-700: #334155; /* Títulos secundarios */
+    --clr-neutral-800: #1e293b; /* Casi negro (ideal para texto principal) */
+    --clr-neutral-900: #0f172a; /* Negro profundo azulado */
+    --clr-neutral-1000: #000000; /* Negro Absoluto */
+}
